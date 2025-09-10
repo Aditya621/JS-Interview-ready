@@ -1,18 +1,4 @@
 # Preparing for JavaScript interview topics
-_Exported on 9/10/2025 at 14:05:14 GMT+5:30 from Cursor (1.5.9)_
-
----
-
-**User**
-
-im preparing for javascript interview please tell me what topic i need to focus and its expanantion too.
-
----
-
-**Cursor**
-
-I'll help you prepare for your JavaScript interview by outlining the key topics you should focus on and providing detailed explanations for each. Let me create a comprehensive study guide for you.
-
 
 # JavaScript Interview Preparation Guide
 
